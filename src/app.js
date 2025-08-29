@@ -23,7 +23,7 @@ app.use(cors({
 
 //import healthcheck routers
 
-import { healthCheckRouter } from "./routes/healthcheck.routes.js";
+import healthCheckRouter from "./routes/healthcheck.routes.js";
 
 app.use("/api/v1/healthcheck",healthCheckRouter)
 

@@ -1,9 +1,9 @@
 import { Router } from "express";
-import { healthcheck } from "../controllers/healthcheck.controllers";
+import { healthcheck } from "../controllers/healthcheck.controllers.js";
 
-const router = Router();
+const healthCheckRouter = Router();
 
-router.route("/").get(healthcheck);
+healthCheckRouter.route("/").get(healthcheck);
 // router.route("/instagram").get(healthcheck);
 
-export default router;
+export default healthCheckRouter;

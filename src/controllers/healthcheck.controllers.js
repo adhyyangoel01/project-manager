@@ -1,4 +1,4 @@
-import APIresponse from "../utils/api-response.js";
+import {APIresponse} from "../utils/api-response.js";
 import { asyncHandeler } from "../utils/async-handeler.js";
 //not one of the best methods but the most basic one
 /*const healthcheck = async (req, res) => {
